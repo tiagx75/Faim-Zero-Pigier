@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Faim Zéro – Pigier Paris</title>
+<meta name="claude:search" content="Site du projet étudiant Faim Zéro à Pigier Paris : une cantine anti-gaspi solidaire. On peut y promettre un don ou demander de l'aide alimentaire, éventuellement de façon anonyme. Une rubrique explique, chiffres et sources à l'appui, pourquoi la faim nuit à l'apprentissage. L'équipe exporte les réponses en deux fichiers Excel.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Inter:wght@400;600;700&family=Caveat:wght@600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#FBF7EF,#17130E);--card:light-dark(#FFFFFF,#221C15);--ink:light-dark(#1F1A14,#F3ECE0);--soft:light-dark(#5E554A,#C9BFB0);--line:light-dark(#E6DDCD,#3A3127);--mus:#DDA63A;--musd:light-dark(#F4E1B5,#3B2E14);--red:light-dark(#B8321D,#F08A72);--grn:light-dark(#2E5A3A,#8FC79E)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:'Archivo Black',Impact,sans-serif;font-weight:400;line-height:1.08;margin:0}
+h2{font-size:clamp(30px,4.4vw,46px)}h3{font-size:20px}
+.wrap{max-width:1180px;margin:0 auto;padding:0 20px}
+a{color:var(--grn)}
+button,input,select,textarea{font:inherit;font-size:16px}
+:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.top{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:64px;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink)}
+.brand b{font-family:'Archivo Black',sans-serif;font-weight:400;font-size:22px}
+.brand small{font-size:13px;color:var(--soft)}
+.dot{width:34px;height:34px;border-radius:50%;background:var(--mus);display:grid;place-items:center;font-family:'Archivo Black';font-size:13px;color:#1F1A14}
+.nav{display:flex;gap:4px;flex-wrap:wrap}
+.nav a{color:var(--ink);text-decoration:none;padding:10px 12px;border-radius:8px;font-weight:600;font-size:15px}
+.nav a:hover{background:var(--musd)}
+.nav a.cta{background:var(--ink);color:var(--bg)}
+</style>
+<header class="top"><div class="wrap">
+<a class="brand" href="#accueil"><span class="dot">ODD 2</span><span><b>Faim Zéro</b><br><small>Projet étudiant · Pigier Paris</small></span></a>
+<nav class="nav"><a href="#pourquoi">Pourquoi</a><a href="#comment">Comment ça marche</a><a href="#aide">Demander de l'aide</a><a class="cta" href="#don">Faire un don</a></nav>
+</div></header>
+
+<style>
+.hero{background:var(--mus);color:#1F1A14}
+.hero .wrap{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:32px;align-items:center;padding-top:56px;padding-bottom:56px}
+.hero h1{font-size:clamp(46px,7vw,84px)}
+.hero p{font-size:19px;max-width:34em;margin:18px 0 26px}
+.hand{font-family:Caveat,cursive;font-size:28px;display:block;margin-bottom:6px}
+.btns{display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 22px;border-radius:999px;font-weight:700;text-decoration:none;border:2px solid #1F1A14;cursor:pointer}
+.b1{background:#1F1A14;color:#FBF7EF}.b2{background:transparent;color:#1F1A14}
+.hero svg{width:100%;height:auto;max-height:420px}
+</style>
+<section class="hero" id="accueil"><div class="wrap">
+<div>
+<span class="hand">Pigier Paris, campus du 19e</span>
+<h1>Personne ne devrait étudier le ventre vide.</h1>
+<p>Faim Zéro récupère chaque soir les invendus des commerces du quartier pour servir le lendemain midi des repas complets à petit prix. Ce qui reste est offert aux étudiants qui en ont le plus besoin.</p>
+<div class="btns"><a class="btn b1" href="#don">Je fais un don</a><a class="btn b2" href="#aide">J'ai besoin d'aide</a></div>
+</div>
+<svg viewBox="0 0 520 420" role="img" aria-label="Un plateau repas avec un plat chaud, une baguette et une pomme">
+<ellipse cx="260" cy="372" rx="220" ry="22" fill="#1F1A14" opacity=".12"/>
+<rect x="40" y="150" width="440" height="220" rx="26" fill="#FBF7EF" stroke="#1F1A14" stroke-width="4"/>
+<circle cx="200" cy="262" r="86" fill="#FFFFFF" stroke="#1F1A14" stroke-width="4"/>
+<circle cx="200" cy="262" r="60" fill="#E9B44C"/>
+<path d="M160 250q20-26 40 0t40 0" fill="none" stroke="#B8321D" stroke-width="7" stroke-linecap="round"/>
+<path d="M160 278q20-22 40 0t40 0" fill="none" stroke="#B8321D" stroke-width="7" stroke-linecap="round"/>
+<g transform="rotate(-24 380 230)"><rect x="300" y="210" width="170" height="40" rx="20" fill="#D9A25A" stroke="#1F1A14" stroke-width="4"/><path d="M330 222l14 16M362 222l14 16M394 222l14 16M426 222l14 16" stroke="#1F1A14" stroke-width="4" stroke-linecap="round"/></g>
+<circle cx="400" cy="312" r="34" fill="#B8321D" stroke="#1F1A14" stroke-width="4"/>
+<path d="M400 280q4-18 18-22" fill="none" stroke="#1F1A14" stroke-width="4" stroke-linecap="round"/>
+<path d="M418 262q14-10 24 0q-12 10-24 0z" fill="#2E5A3A"/>
+<path d="M90 70q30-40 60 0M190 50q30-40 60 0M290 70q30-40 60 0" fill="none" stroke="#1F1A14" stroke-width="4" stroke-linecap="round" opacity=".55"/>
+</svg>
+</div></section>
+
+<style>
+.sec{padding:72px 0}
+.lead{font-size:18px;color:var(--soft);max-width:46em;margin:14px 0 36px}
+.figs{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:16px}
+.fig{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:24px}
+.fig strong{display:block;font-family:'Archivo Black',sans-serif;font-weight:400;font-size:48px;line-height:1;color:var(--red);margin-bottom:10px}
+.fig p{margin:0}
+.fig a{font-size:13px}
+.split{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:24px;margin-top:24px}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:28px}
+.bar{margin:16px 0}
+.bar .l{display:flex;justify-content:space-between;gap:12px;font-size:15px;margin-bottom:6px}
+.bar .t{height:16px;background:var(--line);border-radius:99px;overflow:hidden}
+.bar .f{height:100%;background:var(--red);border-radius:99px}
+.mech{list-style:none;padding:0;margin:16px 0 0;display:grid;gap:14px}
+.mech li{display:grid;grid-template-columns:42px 1fr;gap:12px;align-items:start}
+.mech span{width:42px;height:42px;border-radius:50%;background:var(--musd);display:grid;place-items:center;font-weight:700}
+.info{background:var(--musd);border-radius:18px;padding:22px 26px;margin-top:24px}
+.src{font-size:13px;color:var(--soft);margin-top:28px}
+.src ol{padding-left:20px;margin:8px 0 0}
+</style>
+<section class="sec" id="pourquoi"><div class="wrap">
+<h2>La faim fait baisser les notes, pas seulement l'énergie</h2>
+<p class="lead">Sauter un repas, ce n'est pas qu'avoir un creux. Le cerveau tourne au glucose, et les études sur les étudiants montrent toutes le même lien : quand on mange mal ou pas assez, on se concentre moins, on décroche plus et on réussit moins bien.</p>
+
+<div class="figs">
+<div class="fig"><strong>20 %</strong><p>de l'énergie du corps part dans le cerveau, qui ne pèse pourtant que 2 % du poids. Il consomme environ 120 g de glucose par jour. <a href="https://www.alimentarium.org/fr/savoir/bien-nourrir-son-cerveau">Alimentarium</a></p></div>
+<div class="fig"><strong>65 %</strong><p>des étudiants précaires sautent au moins un repas par semaine faute de moyens (enquête Linkee, Ipsos BVA, 2026, plus de 25 000 étudiants). <a href="https://www.ipsos.com/fr-fr/node/1073446">Ipsos</a></p></div>
+<div class="fig"><strong>36 %</strong><p>des étudiants sautent un repas souvent ou de temps en temps par manque d'argent (baromètre Cop1-Ifop, septembre 2025). <a href="https://www.brut.media/fr/articles/france/societe/par-manque-dargent-un-tiers-des-etudiants-sautent-des-repas">Brut</a></p></div>
+<div class="fig"><strong>2 fois</strong><p>plus de décrochage chez les étudiants qui ne mangent pas à leur faim que chez ceux qui mangent normalement (Université Sorbonne Paris Nord). <a href="https://www.univ-spn.fr/wp-content/uploads/CP_Insecurite_alimentaire_etudiants-1.pdf">USPN</a></p></div>
+</div>
+
+<div class="split">
+<div class="panel">
+<h3>Le décrochage suit la faim</h3>
+<p style="color:var(--soft);margin:8px 0 0">Part des étudiants en décrochage académique, Université Sorbonne Paris Nord (Seine-Saint-Denis), étude publiée dans PLOS One.</p>
+<div class="bar"><div class="l"><span>Ne mangent pas assez</span><b>32 %</b></div><div class="t"><div class="f" style="width:32%"></div></div></div>
+<div class="bar"><div class="l"><span>Mangent mal (qualité insuffisante)</span><b>23 %</b></div><div class="t"><div class="f" style="width:23%"></div></div></div>
+<div class="bar"><div class="l"><span>Mangent à leur faim</span><b>16 %</b></div><div class="t"><div class="f" style="width:16%;background:var(--grn)"></div></div></div>
+<p style="font-size:14px;color:var(--soft);margin:0">Dans cette université, 11 % des étudiants ne mangent pas assez et 35 % mangent mal.</p>
+</div>
+<div class="panel">
+<h3>Comment la faim freine l'apprentissage</h3>
+<ul class="mech">
+<li><span>1</span><div><b>Moins de concentration.</b> Sans assez de glucose, la mémoire, l'attention et l'apprentissage déclinent. Une étude américaine de 2025 montre qu'une alimentation insuffisante réduit la concentration et retarde l'obtention du diplôme.</div></li>
+<li><span>2</span><div><b>Plus de stress.</b> Sur 2 377 étudiants de Géorgie (États-Unis), 29 % ne mangeaient pas à leur faim. Leur santé mentale était plus fragile, et c'est par ce stress que leurs notes baissaient.</div></li>
+<li><span>3</span><div><b>Moins de présence en cours.</b> Les étudiants concernés décrivent une concentration en baisse, plus d'absences en cours et aux examens, et un bien-être dégradé.</div></li>
+</ul>
+</div>
+</div>
+
+<div class="info"><b>Bon à savoir :</b> depuis le 4 mai 2026, le repas Crous coûte 1 € pour tous les étudiants, alternants compris, avec un compte Izly activé. Faim Zéro ne le remplace pas : nous servons un repas sur place, sans perdre sa pause, et nous aidons ceux qui passent entre les mailles.</div>
+
+<div class="src"><b>Sources</b><ol>
+<li><a href="https://www.alimentarium.org/fr/savoir/bien-nourrir-son-cerveau">Alimentarium, « Bien nourrir son cerveau »</a></li>
+<li><a href="https://www.ipsos.com/fr-fr/node/1073446">Ipsos BVA pour Linkee, « Avoir 20 ans en 2026 »</a></li>
+<li><a href="https://www.brut.media/fr/articles/france/societe/par-manque-dargent-un-tiers-des-etudiants-sautent-des-repas">Brut, baromètre Cop1-Ifop 2025</a></li>
+<li><a href="https://www.univ-spn.fr/wp-content/uploads/CP_Insecurite_alimentaire_etudiants-1.pdf">Université Sorbonne Paris Nord, communiqué sur l'étude PLOS One</a></li>
+<li><a href="https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11855542/">Int. J. Environ. Res. Public Health, 2025 : sécurité alimentaire et réussite</a></li>
+<li><a href="https://open.library.emory.edu/concern/publications/fe009cf6-740a-421a-a8e3-4b3ee40661b1">Raskind et al., Public Health Nutrition, 2019 (Géorgie)</a></li>
+<li><a href="https://erudit.org/en/journals/cjhe/2021-v51-n2-cjhe06423/1082021ar">Revue canadienne d'enseignement supérieur, 2021</a></li>
+<li><a href="https://www.etudiant.gouv.fr/fr/comment-beneficier-du-repas-crous-1-eu-3123?lang=en">etudiant.gouv.fr, repas Crous à 1 €</a></li>
+</ol></div>
+</div></section>
+
+<style>
+.dark{background:var(--grn);color:#FBF7EF}
+:root .dark{--grn:#2E5A3A}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:16px;margin-top:32px;counter-reset:s}
+.step{border:2px solid rgba(251,247,239,.35);border-radius:18px;padding:24px}
+.step em{font-style:normal;font-family:Caveat,cursive;font-size:30px;color:#F4D48C}
+.step p{margin:8px 0 0;color:#E8E1D3}
+</style>
+<section class="sec dark" id="comment"><div class="wrap">
+<h2>Un circuit court, du commerce au plateau</h2>
+<div class="steps">
+<div class="step"><em>17 h</em><h3>La collecte</h3><p>Trois bénévoles font la tournée des boulangeries et du supermarché partenaires et récupèrent les invendus encore bons, donnés ou vendus à prix anti-gaspi.</p></div>
+<div class="step"><em>Le lendemain midi</em><h3>Le repas à petit prix</h3><p>Dans notre local à Pigier : un plat chaud réchauffé, un dessert et du pain, à prix fixe et cassé, pour tous les étudiants.</p></div>
+<div class="step"><em>17 h 30</em><h3>Les restes offerts</h3><p>Ce qui n'a pas été vendu est donné gratuitement aux étudiants inscrits qui en ont besoin, en toute discrétion.</p></div>
+</div>
+</div></section>
+
+<style>
+.forms{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,460px),1fr));gap:24px;margin-top:32px;align-items:start}
+form{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:28px;display:grid;gap:16px}
+form h3{font-size:26px}
+.row{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,180px),1fr));gap:12px}
+label{display:grid;gap:6px;font-weight:600;font-size:15px}
+label i{font-style:normal;font-weight:400;color:var(--soft);font-size:13px}
+input,select,textarea{width:100%;min-height:46px;padding:10px 12px;border:1.5px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink)}
+textarea{min-height:110px;resize:vertical}
+input:disabled{opacity:.5}
+.chk{display:grid;grid-template-columns:24px 1fr;gap:10px;align-items:start;font-weight:400}
+.chk input{min-height:22px;width:22px;margin:2px 0 0;accent-color:var(--grn)}
+.amts{display:flex;gap:8px;flex-wrap:wrap}
+.amts button{min-height:44px;min-width:64px;border-radius:999px;border:1.5px solid var(--line);background:var(--bg);color:var(--ink);font-weight:700;cursor:pointer}
+.amts button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.go{min-height:52px;border:0;border-radius:999px;background:var(--red);color:#fff;font-weight:700;font-size:17px;cursor:pointer}
+.go[disabled]{opacity:.55;cursor:wait}
+.note{font-size:13px;color:var(--soft);margin:0}
+.msg{border-radius:12px;padding:12px 14px;font-size:15px;display:none}
+.msg.ok{display:block;background:light-dark(#E3F1E6,#1E3527);color:var(--grn)}
+.msg.err{display:block;background:light-dark(#FBE5E0,#3B1D16);color:var(--red)}
+.anon{background:var(--musd);border-radius:12px;padding:12px 14px}
+</style>
+<section class="sec" id="don"><div class="wrap">
+<h2>Agir : donner ou demander de l'aide</h2>
+<p class="lead" id="aide">Les deux formulaires vont à l'équipe Faim Zéro, et à elle seule. Aucun paiement n'est demandé sur ce site : après un don, nous vous recontactons pour le versement.</p>
+<p class="msg err" id="gate" role="status"></p>
+<div class="forms">
+
+<form id="fDon" novalidate>
+<h3>Je fais un don</h3>
+<label>Montant du don (€)
+<div class="amts" role="group" aria-label="Montants rapides"><button type="button" data-v="5" aria-pressed="false">5 €</button><button type="button" data-v="10" aria-pressed="false">10 €</button><button type="button" data-v="20" aria-pressed="false">20 €</button><button type="button" data-v="50" aria-pressed="false">50 €</button></div>
+<input id="dMontant" type="number" min="1" step="1" inputmode="numeric" placeholder="Ou un autre montant" required>
+</label>
+<div class="row">
+<label>Fréquence<select id="dFreq"><option>Une seule fois</option><option>Chaque mois</option></select></label>
+<label>Comment verser ?<select id="dMoyen"><option>Cagnotte en ligne</option><option>Virement</option><option>Espèces au stand</option></select></label>
+</div>
+<div class="row">
+<label>Prénom<input id="dPrenom" autocomplete="given-name"></label>
+<label>Nom<input id="dNom" autocomplete="family-name"></label>
+</div>
+<div class="row">
+<label>E-mail<input id="dMail" type="email" autocomplete="email" required></label>
+<label>Téléphone <i>(facultatif)</i><input id="dTel" type="tel" autocomplete="tel"></label>
+</div>
+<label>Un mot pour les étudiants <i>(facultatif)</i><textarea id="dMsg"></textarea></label>
+<label class="chk anon"><input id="dAnon" type="checkbox"><span><b>Don anonyme.</b> Votre nom n'apparaîtra jamais dans nos remerciements publics.</span></label>
+<label class="chk"><input id="dRgpd" type="checkbox" required><span>J'accepte que l'équipe Faim Zéro conserve ces informations jusqu'à la fin de l'année scolaire pour me recontacter au sujet de mon don.</span></label>
+<p class="msg" id="dOut" role="status"></p>
+<button class="go" type="submit">Envoyer ma promesse de don</button>
+</form>
+
+<form id="fAide" novalidate>
+<h3>J'ai besoin d'aide</h3>
+<p class="note">Vos réponses ne sont lues que par le référent de l'équipe. Elles servent à vous proposer des repas offerts ou à prix solidaire, jamais à vous juger.</p>
+<label class="chk anon"><input id="aAnon" type="checkbox"><span><b>Je veux rester anonyme.</b> Mon nom et mon prénom ne seront pas enregistrés : seul mon moyen de contact sera connu du référent.</span></label>
+<div class="row">
+<label>Prénom<input id="aPrenom" autocomplete="given-name"></label>
+<label>Nom<input id="aNom" autocomplete="family-name"></label>
+</div>
+<div class="row">
+<label>E-mail<input id="aMail" type="email" autocomplete="email"></label>
+<label>Téléphone<input id="aTel" type="tel" autocomplete="tel"></label>
+</div>
+<p class="note">Indiquez au moins un e-mail ou un téléphone pour qu'on puisse vous répondre.</p>
+<div class="row">
+<label>Formation <i>(facultatif)</i><input id="aForm" placeholder="ex. BTS CG 2e année"></label>
+<label>Situation<select id="aStatut"><option>En alternance</option><option>Sans contrat d'alternance</option><option>En formation initiale</option><option>Autre</option></select></label>
+</div>
+<div class="row">
+<label>Ressources par mois<select id="aRev" required><option value="">Choisir</option><option>Moins de 300 €</option><option>De 300 à 600 €</option><option>De 600 à 900 €</option><option>De 900 à 1 200 €</option><option>Plus de 1 200 €</option></select></label>
+<label>Repas sautés par semaine<select id="aRepas"><option>Aucun</option><option>1 ou 2</option><option>3 à 5</option><option>Plus de 5</option></select></label>
+</div>
+<label>Pourquoi êtes-vous en difficulté ?<textarea id="aRaison" required placeholder="Loyer, perte de contrat, frais imprévus... Dites-en autant que vous voulez."></textarea></label>
+<fieldset style="border:0;padding:0;margin:0;display:grid;gap:8px"><legend style="font-weight:600;font-size:15px;margin-bottom:6px">Ce qui vous aiderait</legend>
+<label class="chk"><input type="checkbox" name="aBes" value="Repas du midi à prix solidaire"><span>Repas du midi à prix solidaire</span></label>
+<label class="chk"><input type="checkbox" name="aBes" value="Repas du soir offerts"><span>Repas du soir offerts</span></label>
+<label class="chk"><input type="checkbox" name="aBes" value="Infos sur mes droits (Crous, CAF)"><span>Infos sur mes droits (Crous à 1 €, CAF, aides)</span></label>
+</fieldset>
+<label class="chk"><input id="aRgpd" type="checkbox" required><span>J'accepte que le référent Faim Zéro conserve ces informations jusqu'à la fin de l'année scolaire pour m'aider. Je peux demander leur suppression à tout moment.</span></label>
+<p class="msg" id="aOut" role="status"></p>
+<button class="go" type="submit">Envoyer ma demande</button>
+</form>
+</div>
+</div></section>
+
+<style>
+.admin{display:none;background:var(--musd)}
+.admin.on{display:block}
+.kpis{display:flex;gap:16px;flex-wrap:wrap;margin:20px 0}
+.kpi{background:var(--card);border-radius:14px;padding:16px 20px;min-width:180px}
+.kpi b{font-family:'Archivo Black';font-weight:400;font-size:34px;display:block}
+.scroll{overflow-x:auto;background:var(--card);border-radius:14px;margin-top:12px}
+table{border-collapse:collapse;width:100%;font-size:14px}
+th,td{text-align:left;padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+th{white-space:nowrap}
+.xl{min-height:48px;padding:0 20px;border-radius:999px;border:2px solid var(--ink);background:var(--ink);color:var(--bg);font-weight:700;cursor:pointer}
+</style>
+<section class="sec admin" id="equipe"><div class="wrap">
+<h2>Espace équipe</h2>
+<p class="lead" style="margin-bottom:0">Visible seulement par les responsables du site. Exportez les réponses en Excel, un fichier pour les donateurs, un pour les demandes d'aide.</p>
+<div class="kpis"><div class="kpi"><b id="kDon">0</b>promesses de don</div><div class="kpi"><b id="kTot">0 €</b>promis au total</div><div class="kpi"><b id="kAide">0</b>demandes d'aide</div></div>
+<div class="btns"><button class="xl" id="xDon" type="button">Télécharger donateurs.xlsx</button><button class="xl" id="xAide" type="button">Télécharger demandes.xlsx</button><button class="btn b2" id="xRef" type="button" style="border-color:var(--ink);color:var(--ink)">Actualiser</button></div>
+<p class="msg" id="xOut" role="status"></p>
+<h3 style="margin-top:28px">Dernières demandes d'aide</h3>
+<div class="scroll"><table><thead><tr><th>Date</th><th>Nom</th><th>Contact</th><th>Ressources</th><th>Repas sautés</th><th>Raison</th></tr></thead><tbody id="tAide"></tbody></table></div>
+<h3 style="margin-top:28px">Dernières promesses de don</h3>
+<div class="scroll"><table><thead><tr><th>Date</th><th>Nom</th><th>Montant</th><th>Fréquence</th><th>Moyen</th><th>Contact</th></tr></thead><tbody id="tDon"></tbody></table></div>
+</div></section>
+
+<style>
+footer{background:#1F1A14;color:#E8E1D3;padding:40px 0;font-size:14px}
+footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+footer b{font-family:'Archivo Black';font-weight:400;font-size:20px;color:#DDA63A}
+</style>
+<footer><div class="wrap">
+<div><b>Faim Zéro</b><br>Projet RSE porté par des étudiants de Pigier Paris.<br>Ce site n'est pas un site officiel de l'école.</div>
+<div>Vos données : utilisées uniquement par l'équipe Faim Zéro,<br>supprimées à la fin de l'année scolaire, jamais revendues.</div>
+</div></footer>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/xlsx/0.18.5/xlsx.full.min.js"></script>
+<script>
+{
+const $ = s => document.querySelector(s);
+let db = null, user = null, uid = null, dl = null;
+const now = () => { const d = new Date(); return d.toLocaleDateString('fr-FR') + ' ' + d.toLocaleTimeString('fr-FR', {hour:'2-digit', minute:'2-digit'}); };
+const say = (el, txt, ok) => { el.textContent = txt; el.className = 'msg ' + (ok ? 'ok' : 'err'); };
+const val = id => $(id).value.trim();
+
+document.querySelectorAll('.amts button').forEach(b => b.addEventListener('click', () => {
+  document.querySelectorAll('.amts button').forEach(x => x.setAttribute('aria-pressed', x === b));
+  $('#dMontant').value = b.dataset.v;
+}));
+$('#dMontant').addEventListener('input', () => document.querySelectorAll('.amts button').forEach(x => x.setAttribute('aria-pressed', x.dataset.v === $('#dMontant').value)));
+$('#aAnon').addEventListener('change', e => { ['#aPrenom','#aNom'].forEach(id => { $(id).disabled = e.target.checked; if (e.target.checked) $(id).value = ''; }); });
+
+async function save(col, rec) {
+  if (!db || !uid) throw new Error('off');
+  const ref = db.doc(col + '/' + uid);
+  const snap = await ref.get();
+  const prev = snap.exists ? (snap.data().entrees || []) : [];
+  await ref.set({ entrees: [...prev, rec], maj: rec.date });
+}
+const failText = 'L’envoi n’a pas fonctionné. Vérifiez que vous êtes connecté et que le lien vous permet de participer, puis réessayez.';
+
+$('#fDon').addEventListener('submit', async e => {
+  e.preventDefault();
+  const out = $('#dOut'), m = Number(val('#dMontant'));
+  if (!(m >= 1)) return say(out, 'Indiquez un montant d’au moins 1 €.');
+  if (!/^\S+@\S+\.\S+$/.test(val('#dMail'))) return say(out, 'Indiquez une adresse e-mail valide.');
+  if (!$('#dRgpd').checked) return say(out, 'Cochez la case d’accord pour envoyer.');
+  const rec = { date: now(), montant: m, frequence: val('#dFreq'), moyen: val('#dMoyen'), prenom: val('#dPrenom'), nom: val('#dNom'), email: val('#dMail'), telephone: val('#dTel'), message: val('#dMsg'), anonyme: $('#dAnon').checked };
+  const btn = e.target.querySelector('.go'); btn.disabled = true;
+  try { await save('dons', rec); say(out, 'Merci ! Votre promesse de ' + m + ' € est bien enregistrée. Nous vous recontactons pour le versement.', true); e.target.reset(); document.querySelectorAll('.amts button').forEach(x => x.setAttribute('aria-pressed', false)); }
+  catch (err) { say(out, failText); }
+  btn.disabled = false;
+});
+
+$('#fAide').addEventListener('submit', async e => {
+  e.preventDefault();
+  const out = $('#aOut'), anon = $('#aAnon').checked;
+  if (!val('#aMail') && !val('#aTel')) return say(out, 'Indiquez au moins un e-mail ou un téléphone.');
+  if (val('#aMail') && !/^\S+@\S+\.\S+$/.test(val('#aMail'))) return say(out, 'L’adresse e-mail ne semble pas valide.');
+  if (!val('#aRev')) return say(out, 'Choisissez une tranche de ressources.');
+  if (!val('#aRaison')) return say(out, 'Expliquez en quelques mots votre situation.');
+  if (!$('#aRgpd').checked) return say(out, 'Cochez la case d’accord pour envoyer.');
+  const besoins = [...document.querySelectorAll('input[name=aBes]:checked')].map(x => x.value).join(', ');
+  const rec = { date: now(), anonyme: anon, prenom: anon ? '' : val('#aPrenom'), nom: anon ? '' : val('#aNom'), email: val('#aMail'), telephone: val('#aTel'), formation: val('#aForm'), situation: val('#aStatut'), ressources: val('#aRev'), repasSautes: val('#aRepas'), raison: val('#aRaison'), besoins };
+  const btn = e.target.querySelector('.go'); btn.disabled = true;
+  try { await save('demandes', rec); say(out, 'Votre demande est bien envoyée. Le référent vous recontacte rapidement, en toute discrétion.', true); e.target.reset(); ['#aPrenom','#aNom'].forEach(id => $(id).disabled = false); }
+  catch (err) { say(out, failText); }
+  btn.disabled = false;
+});
+
+async function load(col) {
+  const snap = await db.collection(col).get();
+  const rows = [];
+  snap.docs.forEach(d => (d.data().entrees || []).forEach(r => rows.push(r)));
+  return rows;
+}
+const cell = t => { const td = document.createElement('td'); td.textContent = t == null ? '' : String(t); return td; };
+const who = r => r.anonyme && !r.nom && !r.prenom ? 'Anonyme' : ((r.prenom || '') + ' ' + (r.nom || '')).trim() + (r.anonyme ? ' (anonyme)' : '');
+let dons = [], aides = [];
+
+async function refresh() {
+  try {
+    [dons, aides] = await Promise.all([load('dons'), load('demandes')]);
+    $('#kDon').textContent = dons.length;
+    $('#kTot').textContent = dons.reduce((s, r) => s + (Number(r.montant) || 0), 0) + ' €';
+    $('#kAide').textContent = aides.length;
+    const ta = $('#tAide'); ta.replaceChildren();
+    aides.slice(-30).reverse().forEach(r => { const tr = document.createElement('tr'); [r.date, who(r), [r.email, r.telephone].filter(Boolean).join(' · '), r.ressources, r.repasSautes, r.raison].forEach(v => tr.append(cell(v))); ta.append(tr); });
+    const td = $('#tDon'); td.replaceChildren();
+    dons.slice(-30).reverse().forEach(r => { const tr = document.createElement('tr'); [r.date, who(r), r.montant + ' €', r.frequence, r.moyen, [r.email, r.telephone].filter(Boolean).join(' · ')].forEach(v => tr.append(cell(v))); td.append(tr); });
+  } catch (err) { say($('#xOut'), 'Impossible de charger les réponses pour le moment.'); }
+}
+
+async function exportX(rows, cols, name, sheet) {
+  const out = $('#xOut');
+  if (!window.XLSX) return say(out, 'La bibliothèque Excel n’a pas pu se charger. Rechargez la page.');
+  const data = rows.map(r => Object.fromEntries(cols.map(([k, h]) => [h, typeof r[k] === 'boolean' ? (r[k] ? 'Oui' : 'Non') : (r[k] ?? '')])));
+  const ws = XLSX.utils.json_to_sheet(data, { header: cols.map(c => c[1]) });
+  ws['!cols'] = cols.map(c => ({ wch: c[2] || 18 }));
+  const wb = XLSX.utils.book_new(); XLSX.utils.book_append_sheet(wb, ws, sheet);
+  const buf = XLSX.write(wb, { bookType: 'xlsx', type: 'array' });
+  const blob = new Blob([buf], { type: 'application/vnd.openxmlformats-officedocument.spreadsheetml.sheet' });
+  if (!dl) return say(out, 'Le téléchargement n’est pas disponible dans cette vue. Ouvrez la page sur claude.ai.');
+  try { await dl.save({ filename: name, data: blob }); say(out, name + ' est prêt (' + rows.length + ' lignes).', true); }
+  catch (err) { say(out, 'Téléchargement annulé ou refusé.'); }
+}
+const colsDon = [['date','Date',18],['anonyme','Anonyme',10],['prenom','Prénom'],['nom','Nom'],['email','E-mail',26],['telephone','Téléphone',16],['montant','Montant (€)',12],['frequence','Fréquence',16],['moyen','Moyen de versement',20],['message','Message',40]];
+const colsAide = [['date','Date',18],['anonyme','Anonyme',10],['prenom','Prénom'],['nom','Nom'],['email','E-mail',26],['telephone','Téléphone',16],['formation','Formation',20],['situation','Situation',22],['ressources','Ressources mensuelles',20],['repasSautes','Repas sautés / semaine',20],['besoins','Besoins',36],['raison','Raison de la difficulté',60]];
+$('#xDon').addEventListener('click', () => exportX(dons, colsDon, 'donateurs.xlsx', 'Donateurs'));
+$('#xAide').addEventListener('click', () => exportX(aides, colsAide, 'demandes.xlsx', 'Demandes'));
+$('#xRef').addEventListener('click', refresh);
+
+(async () => {
+  const use = window.claude && window.claude.use;
+  if (!use) return say($('#gate'), 'Les formulaires ne peuvent pas envoyer de réponses dans cette vue.');
+  try {
+    [user, db, dl] = await Promise.all([claude.use('user'), claude.use('db'), claude.use('downloads')]);
+    uid = user ? await user.id() : null;
+  } catch (err) {}
+  if (!db || !uid) say($('#gate'), 'Pour envoyer un formulaire, connectez-vous à votre compte Claude puis rouvrez ce lien.');
+  if (user && db && await user.canEdit()) { $('#equipe').classList.add('on'); refresh(); }
+})();
+}
+</script>
+</body>
+</html>
